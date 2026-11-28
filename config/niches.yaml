@@ -1,0 +1,158 @@
+# Cấu hình toàn bộ danh mục sản phẩm (Niches), từ khóa Hot Trend/Viral, bộ lọc cứng & trọng số chấm điểm
+hard_filters:
+  min_rating_star: 4.7
+  min_sales_count: 300
+  min_price_vnd: 110000
+  allowed_shop_types:
+    - 1  # Shopee Mall (Official)
+    - 2  # Shop Yêu Thích (Preferred)
+    - 4  # Shop Yêu Thích+ (Preferred Plus)
+  min_est_commission_vnd: 20000
+  min_commission_rate: 0.08
+  dedup_days_per_page: 21
+  exclude_blacklisted: true
+
+scoring_weights:
+  commission_vnd: 0.40
+  sales_velocity: 0.30
+  rating_trust: 0.10
+  discount_appeal: 0.10
+  category_historical: 0.10
+  min_pass_score: 55.0
+
+# Chế độ quét đa chiều: sort_type 2 (Bán chạy / Viral) & 5 (Hoa hồng cao / Affiliate nhiều)
+scan_strategies:
+  sort_types:
+    - 2  # Top Sales / Viral
+    - 5  # Highest Commission / Top Affiliate
+  trending_keywords:
+    - "hot trend tiktok"
+    - "deal sốc chính hãng"
+    - "bán chạy nhất"
+    - "voucher freeship"
+
+niches:
+  - category_id: 100636
+    name: "Gia dụng thông minh & Nhà cửa"
+    keywords:
+      - "máy hút bụi cầm tay"
+      - "nồi chiên không dầu"
+      - "máy xay sinh tố mini"
+      - "đèn bàn học chống cận"
+      - "kệ để đồ nhà bếp"
+      - "robot hút bụi lau nhà"
+    price_min_vnd: 99000
+    price_max_vnd: 2500000
+    target_pages:
+      - "pg_giadung01"
+
+  - category_id: 100013
+    name: "Phụ kiện công nghệ & Góc làm việc"
+    keywords:
+      - "tai nghe bluetooth chống ồn"
+      - "bàn phím cơ không dây"
+      - "giá đỡ laptop nhôm"
+      - "sạc dự phòng nhanh 20000mah"
+      - "chuột công thái học"
+      - "loa bluetooth mini"
+    price_min_vnd: 120000
+    price_max_vnd: 2000000
+    target_pages:
+      - "pg_giadung01"
+
+  - category_id: 100630
+    name: "Chăm sóc cá nhân & Làm đẹp chính hãng"
+    keywords:
+      - "kem chống nắng chính hãng"
+      - "máy rửa mặt sóng âm"
+      - "sữa rửa mặt dịu nhẹ"
+      - "máy sấy tóc ion âm"
+      - "serum dưỡng ẩm phục hồi"
+    price_min_vnd: 85000
+    price_max_vnd: 1500000
+    target_pages:
+      - "pg_giadung01"
+
+  - category_id: 100017
+    name: "Thời trang Nữ & Phụ kiện Hot Trend"
+    keywords:
+      - "váy thiết kế công sở"
+      - "túi xách nữ đeo chéo"
+      - "áo khoác chống nắng uv"
+      - "kính mát thời trang nữ"
+    price_min_vnd: 99000
+    price_max_vnd: 1200000
+    target_pages:
+      - "pg_giadung01"
+
+  - category_id: 100011
+    name: "Thời trang Nam & Phụ kiện"
+    keywords:
+      - "áo polo nam thoáng mát"
+      - "balo laptop chống nước"
+      - "ví da nam cao cấp"
+      - "giày sneaker nam"
+    price_min_vnd: 120000
+    price_max_vnd: 1500000
+    target_pages:
+      - "pg_giadung01"
+
+  - category_id: 100632
+    name: "Mẹ & Bé"
+    keywords:
+      - "máy hâm sữa tiệt trùng"
+      - "bình sữa ppsu cho bé"
+      - "xe đẩy gấp gọn"
+      - "tã bỉm cao cấp"
+    price_min_vnd: 100000
+    price_max_vnd: 2500000
+    target_pages:
+      - "pg_giadung01"
+
+  - category_id: 100001
+    name: "Sức khỏe & Thực phẩm chức năng"
+    keywords:
+      - "viên uống vitamin c"
+      - "máy đo huyết áp điện tử"
+      - "bàn chải điện sóng âm"
+      - "ghế massage cổ vai gáy"
+    price_min_vnd: 120000
+    price_max_vnd: 2500000
+    target_pages:
+      - "pg_giadung01"
+
+  - category_id: 100637
+    name: "Thể thao & Dã ngoại"
+    keywords:
+      - "thảm tập yoga định tuyến"
+      - "bình giữ nhiệt inox 304"
+      - "lều cắm trại tự bung"
+      - "đồng hồ thông minh thể thao"
+    price_min_vnd: 99000
+    price_max_vnd: 2000000
+    target_pages:
+      - "pg_giadung01"
+
+  - category_id: 100629
+    name: "Bách hóa & Đồ ăn vặt Viral"
+    keywords:
+      - "cà phê sữa hòa tan"
+      - "hạt dinh dưỡng mix"
+      - "ngũ cốc granola ăn kiêng"
+      - "nước giặt xả thiên nhiên"
+    price_min_vnd: 80000
+    price_max_vnd: 800000
+    target_pages:
+      - "pg_giadung01"
+
+  - category_id: 100631
+    name: "Thú cưng & Ô tô Xe máy"
+    keywords:
+      - "máy lọc nước cho mèo"
+      - "bơm lốp ô tô mini"
+      - "camera hành trình ô tô"
+      - "hạt thức ăn cho chó mèo"
+    price_min_vnd: 100000
+    price_max_vnd: 2500000
+    target_pages:
+      - "pg_giadung01"

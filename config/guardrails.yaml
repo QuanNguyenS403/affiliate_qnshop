@@ -1,0 +1,70 @@
+# Cấu hình kiểm duyệt chính sách Meta 2026, chống trùng lặp, tần suất và Circuit Breaker
+compliance:
+  max_rewrite_attempts: 2
+  max_cosine_similarity: 0.82
+  similarity_lookback_posts: 50
+  forbid_external_links_in_caption: true
+  price_spike_tolerance_ratio: 0.15  # Không cho phép giá tăng quá 15% so với lúc quét
+  min_live_commission_rate: 0.06     # Ngưỡng hoa hồng tối thiểu khi check lại trước giờ đăng
+  min_human_likeness_score: 80       # Thang chấm điểm giống người thật (100 điểm, dưới 80 viết lại)
+  max_emojis_per_post: 3
+
+  # Từ khóa cấm theo Meta Advertising Policies 2026 & chống Engagement Bait / Spam
+  banned_phrases:
+    personal_attributes:
+      - "bạn đang bị béo phì"
+      - "bạn nghèo"
+      - "da bạn đầy mụn"
+      - "bạn bị hói"
+      - "nợ nần chồng chất"
+    unsubstantiated_claims:
+      - "chữa khỏi 100%"
+      - "trị dứt điểm hoàn toàn"
+      - "cam kết khỏi bệnh"
+      - "thuốc tiên"
+      - "làm giàu không khó"
+      - "kiếm tiền chắc chắn 100%"
+      - "trắng ngay lập tức sau 1 đêm"
+    engagement_bait:
+      - "share ngay để nhận quà"
+      - "tag 3 người bạn vào đây"
+      - "comment chấm để không bị trôi bài"
+      - "ai thấy bài này chấm cái nhé"
+      - "like và share bài viết này để"
+    spam_triggers:
+      - "click vào link ngay kẻo lỡ"
+      - "xả kho vỡ nợ"
+      - "thanh lý nghỉ bán toàn bộ"
+      - "rẻ như cho không"
+
+frequency_limits:
+  max_posts_per_day_per_page: 5
+  min_posts_per_day_per_page: 3
+  min_interval_hours: 3.0
+  jitter_minutes: 15
+  max_reels_per_day_per_page: 3
+  min_value_content_ratio: 0.30
+  delayed_comment_min_sec: 45
+  delayed_comment_max_sec: 120
+  auto_reply_max_per_poll: 10
+  auto_reply_cooldown_sec: 20
+
+optimization:
+  bandit_exploit_ratio: 0.80
+  bandit_explore_ratio: 0.20
+  lookback_days: 14
+  max_cancel_rate_for_blacklist: 0.25
+  min_orders_for_blacklist: 10
+  min_reel_3s_retention_ratio: 0.20
+  consecutive_low_retention_posts: 5
+
+circuit_breaker:
+  critical_meta_error_codes:
+    - 403
+    - 190
+    - 368
+  max_reach_drop_ratio: 0.60      # Tụt > 60% so với trung bình 30 ngày
+  recent_posts_window: 5
+  baseline_window_days: 30
+  max_consecutive_api_failures: 3
+  cooldown_minutes: 360

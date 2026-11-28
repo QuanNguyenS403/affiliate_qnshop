@@ -1,0 +1,12 @@
+banned_patterns:
+- mở bài sáo rỗng kiểu trong thế giới hiện đại
+- liệt kê 5 gạch đầu dòng khô cứng như tờ rơi
+- khen 100% hoàn hảo không có điểm trừ
+- nhét link trực tiếp vào thân bài viết
+avoid_product_traits:
+- hàng giả hoặc đánh giá 1 sao liên tục về lỗi hỏng sau 2 ngày
+- shop không phản hồi bảo hành
+- tỷ lệ hủy đơn > 25% sau >= 10 đơn
+low_performing_angles: []
+blocked_items: []
+last_updated_at: '2026-11-28T07:00:00+00:00'

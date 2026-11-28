@@ -1,0 +1,25 @@
+# Cấu hình Facebook Page, tông giọng, tệp khách hàng và khung giờ xuất bản
+pages:
+  - page_key: "pg_giadung01"
+    fb_page_id: "${META_PAGE_ID}"
+    platforms:
+      - "facebook"
+    name: "QNShop"
+    tone_of_voice: "Thân thiện, thực tế, chia sẻ trải nghiệm thật và đánh giá khách quan (nêu rõ ưu/nhược điểm, thông số p/p), không tâng bốc quá đà"
+    target_audience: "Người tiêu dùng trẻ, nhân viên văn phòng và gia đình Việt Nam 18-45 tuổi quan tâm đồ gia dụng thông minh, phụ kiện công nghệ và sản phẩm tiện ích chính hãng"
+    posting_slots:
+      - "11:30"
+      - "16:30"
+      - "20:30"
+    preferred_formats:
+      - "reel"
+      - "carousel"
+      - "photo"
+    preferred_angles:
+      - "painpoint"
+      - "compare"
+      - "review"
+      - "deal"
+    value_post_ratio: 0.30
+    first_comment_template: "Link sản phẩm chính hãng mình để ở đây cho mọi người tiện tham khảo nhé: {short_link}"
+    auto_reply_enabled: true
